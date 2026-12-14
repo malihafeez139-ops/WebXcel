@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /includes/
+Disallow: /sql/
+Disallow: /admin.php
+Disallow: /wordora/api/
+
+Sitemap: https://webxcel.runasp.net/sitemap.xml
