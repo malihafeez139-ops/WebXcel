@@ -1,0 +1,15 @@
+# secrets
+.env
+*.env
+# dependencies / build output
+node_modules/
+vendor/
+dist/
+# runtime files
+*.log
+cache/
+.wx_ops_v1
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
